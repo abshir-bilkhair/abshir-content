@@ -1,0 +1,6 @@
+{
+  "latest_version_code": 6,
+  "latest_version_name": "1.5",
+  "store_url": "https://play.google.com/store/apps/details?id=com.abshirbilkhair.noorislam",
+  "note": "عند إصدار نسخة جديدة: ارفع latest_version_code إلى رقم النسخة الجديدة وغيّر latest_version_name، ثم احفظ الملف في مستودع abshir-content. سيظهر تنبيه التحديث داخل التطبيق عند المستعملين."
+}
